@@ -44,7 +44,6 @@ Student records are stored dynamically using a singly linked list.
 Student-Record-Management-System/
 │
 ├── header.h
-├── rn.c
 ├── stud_main.c
 ├── stud_add.c
 ├── stud_del.c

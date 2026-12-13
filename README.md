@@ -53,6 +53,18 @@ Student-Record-Management-System/
 ├── stud_other.c
 ├── stud_save.c
 │
+├── screenshots/
+│   ├── add_record.png
+│   ├── all_delete.png
+│   ├── Deleted_record.png
+│   ├── Display_record.png
+│   ├── exit.png
+│   ├── main_menu.png
+│   ├── modify_record.png
+│   ├── reverse_record.png
+│   ├── Save_record.png
+│   └── sort_record.png
+│
 ├── README.md
 ├── LICENSE
 └── .gitignore
@@ -102,6 +114,38 @@ r/R : Reverse the list
 
 Enter your choice:
 ```
+
+## 📸 Project Screenshots
+
+### 1. Main Menu
+![Main Menu](screenshots/main_menu.png)
+
+### 2. Add Student Record
+![Add Record](screenshots/add_record.png)
+
+### 3. Display All Records
+![Display Records](screenshots/Display_record.png)
+
+### 4. Delete Student Record
+![Deleted Record](screenshots/Deleted_record.png)
+
+### 5. Modify Student Record
+![Modify Record](screenshots/modify_record.png)
+
+### 6. Sort Student Records
+![Sort Records](screenshots/sort_record.png)
+
+### 7. Reverse Student Records
+![Reverse Records](screenshots/reverse_record.png)
+
+### 8. Delete All Records
+![Delete All Records](screenshots/all_delete.png)
+
+### 9. Save Student Records
+![Save Records](screenshots/Save_record.png)
+
+### 10. Exit Application
+![Exit Application](screenshots/exit.png)
 
 ## 💾 File Handling
 
